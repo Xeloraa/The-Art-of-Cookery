@@ -1,0 +1,22 @@
+/* C06 — A4 recipe sheets, designed for duplex binding */
+@page{size:A4 portrait;margin:17mm 18mm 18mm 24mm}
+@page :left{margin-left:18mm;margin-right:24mm}
+@page :right{margin-left:24mm;margin-right:18mm}
+@media print{
+html,body{width:auto!important;height:auto!important;background:#fff!important;color:#382a21!important;font:11pt/1.45 Georgia,serif!important}
+header,.controls,.cover,#index{display:none!important}
+.book{border:0!important;box-shadow:none!important;perspective:none!important;margin:0!important;max-width:none!important}
+#recipe{display:block!important;animation:none!important;transform:none!important}
+#recipe .leaf{display:block!important;position:relative;min-height:0!important;box-shadow:none!important;padding:5mm!important;break-after:page;page-break-after:always;overflow:visible!important}
+#recipe .leaf:last-child{break-after:auto;page-break-after:auto}
+body:not(.ink-saving) #recipe .leaf{background:radial-gradient(ellipse at top left,#d8bd8c55,transparent 45%),#f3e7cb!important;print-color-adjust:exact;-webkit-print-color-adjust:exact;border:1px solid #bca784}
+body.ink-saving #recipe .leaf{background:white!important;border:0}
+#recipe .leaf:before,#recipe:after{display:none!important}
+#recipe h2{font:italic 24pt/1.15 Georgia,serif!important;margin:3mm 0}
+#recipe h3{font-size:15pt;margin:4mm 0 2mm;break-after:avoid}
+#recipe p{margin:2mm 0;orphans:3;widows:3}
+#recipe li{margin:0 0 2mm;break-inside:avoid}
+#recipe .art{display:block;width:100%;max-height:47mm!important;object-fit:contain;margin:2mm auto;break-inside:avoid}
+#recipe .folio{display:block!important;font-size:9pt;margin:5mm 0 0}
+#recipe a{overflow-wrap:anywhere}
+}
