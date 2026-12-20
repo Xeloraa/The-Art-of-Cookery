@@ -20,3 +20,6 @@ body.ink-saving #recipe .leaf{background:white!important;border:0}
 #recipe .folio{display:block!important;font-size:9pt;margin:5mm 0 0}
 #recipe a{overflow-wrap:anywhere}
 }
+
+/* C18 — complete volume */
+@media print{body.volume-print>.book,body.volume-print>.journal-panel,body.volume-print>.controls{display:none!important}#print-volume{display:block!important}#print-volume .volume-sheet,#print-volume .leaf{display:block!important;box-shadow:none!important;min-height:0!important;padding:5mm!important;break-after:page;page-break-after:always}#print-volume .volume-recipe:last-child .leaf:last-child{break-after:auto;page-break-after:auto}#print-volume .volume-title{text-align:center;padding-top:65mm!important;min-height:235mm!important}#print-volume h1{font:italic 34pt Georgia,serif}#print-volume h2{font:italic 24pt Georgia,serif}#print-volume .leaf:before{display:none}#print-volume .art{max-height:47mm!important}#print-volume .botanical img{max-height:24mm}#print-volume li{break-inside:avoid}body:not(.ink-saving) #print-volume .volume-sheet,body:not(.ink-saving) #print-volume .leaf{background:#f3e7cb!important;print-color-adjust:exact;border:1px solid #bca784}body.ink-saving #print-volume .volume-sheet,body.ink-saving #print-volume .leaf{background:white!important;border:0}}
